@@ -58,8 +58,8 @@ TexttoSQL/
 ### 1. Clone the repository
 
 
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/Mahesh-Gujarathi/Text-to-SQL-with-Google-Gemini
+cd Text-to-SQL-with-Google-Gemini
 
 
 ### 2. Create and activate a virtual environment
